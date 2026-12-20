@@ -1,0 +1,8 @@
+{
+  "appId": "com.chirag.optionsdesk",
+  "appName": "Options Desk",
+  "webDir": "www",
+  "plugins": {
+    "CapacitorHttp": { "enabled": true }
+  }
+}
